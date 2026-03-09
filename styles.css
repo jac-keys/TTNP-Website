@@ -1,0 +1,202 @@
+/* ===========================
+   Global Page Design
+   ========================== */
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f1f5f9;      /* SAME background on all pages */
+    color: #222;
+}
+
+/* ===========================
+   Header & Navigation
+   ========================== */
+
+header {
+    background-color: #003366;      /* College theme color */
+    padding: 20px;
+    text-align: center;
+    color: white;
+    border-bottom: 5px solid #ffcc00;
+}
+
+header .logo {
+    height: 80px;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+/* Highlight the active page */
+nav a.active {
+    background-color: #ffcc00;
+    color: #003366;
+}
+
+
+nav a:hover {
+    background-color: #ffcc00;
+    color: #003366;
+}
+
+/* ===========================
+   Main Content
+   ========================== */
+
+.content {
+    width: 85%;
+    margin: 30px auto;
+    background: white;
+    padding: 25px 35px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #cbd5e1;
+}
+
+h1 {
+    color: #ffcc00;
+}
+
+h2, h3 {
+    color: #003366;
+}
+
+/* ===========================
+   Tables
+   ========================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table td, table th {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+table th {
+    background-color: #003366;
+    color: white;
+}
+
+/* ===========================
+   Forms
+   ========================== */
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    
+}
+
+form button {
+    background-color: #003366;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #ffcc00;
+    color: #003366;
+}
+
+/* ===========================
+   Gallery Images
+   ========================== */
+
+.gallery img {
+    width: 30%;
+    margin: 10px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px #cbd5e1;
+    cursor: pointer;
+}
+.viewer {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.viewer img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    font-size: 60px;
+    font-weight: bold;
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.prev { left: 30px; }
+.next { right: 30px; }
+
+.prev:hover, .next:hover {
+    color: orange;
+}
+
+/* ===========================
+   Footer
+   ========================== */
+
+footer {
+    background-color: #003366;
+    padding: 10px;
+    margin-top: 40px;
+    color: white;
+    text-align: center;
+}
+footer .social-links {
+    margin-top: 10px;
+}
+
+footer .social-links a {
+    color: #ffdd00;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer .social-links a:hover {
+    text-decoration: underline;
+}

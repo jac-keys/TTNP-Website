@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery - ABC College</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Gallery</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="academics.html">Academics</a>
+        <a href="admission.html">Admission</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+</header>
+
+<div class="content gallery">
+    <h2>Campus & Student Activities</h2>
+
+<img src="img1.jpeg" onclick="openViewer('img1.jpeg')">
+<img src="img2.jpg" onclick="openViewer('img2.jpeg')">
+<img src="img4.jpeg" onclick="openViewer('img4.jpeg')">
+<img src="img5.jpeg" onclick="openViewer('img5.jpeg')">
+<img src="img6.jpeg" onclick="openViewer('img6.jpeg')">
+<img src="img7.jpeg" onclick="openViewer('img7.jpeg')">
+<img src="img8.jpeg" onclick="openViewer('img8.jpeg')">
+<img src="img9.jpeg" onclick="openViewer('img9.jpeg')">
+<img src="img10.jpeg" onclick="openViewer('img10.jpeg')">
+<img src="img11.jpeg" onclick="openViewer('img11.jpeg')">
+<img src="img12.jpeg" onclick="openViewer('img12.jpeg')">
+<img src="img13.jpeg" onclick="openViewer('img13.jpeg')">
+<img src="img14.jpeg" onclick="openViewer('img14.jpeg')">
+<img src="img15.jpeg" onclick="openViewer('img15.jpeg')">
+<img src="img16.jpeg" onclick="openViewer('img16.jpeg')">
+<img src="img17.jpeg" onclick="openViewer('img17.jpeg')">
+<img src="img18.jpeg" onclick="openViewer('img18.jpeg')">
+<img src="img19.jpeg" onclick="openViewer('img19.jpeg')">
+<img src="img20.jpeg" onclick="openViewer('img20.jpeg')">
+<img src="img21.jpeg" onclick="openViewer('img21.jpeg')">
+<img src="img22.jpeg" onclick="openViewer('img22.jpeg')">
+<img src="img23.jpeg" onclick="openViewer('img23.jpeg')">
+<img src="img24.jpeg" onclick="openViewer('img24.jpeg')">
+<img src="img25.jpeg" onclick="openViewer('img25.jpeg')">
+<img src="img26.jpeg" onclick="openViewer('img26.jpeg')">
+<img src="img27.jpeg" onclick="openViewer('img27.jpeg')">
+<img src="img28.jpeg" onclick="openViewer('img28.jpeg')">
+<img src="img29.jpeg" onclick="openViewer('img29.jpeg')">
+<img src="img30.jpeg" onclick="openViewer('img30.jpeg')">
+<img src="img31.jpeg" onclick="openViewer('img31.jpeg')">
+<img src="img32.jpeg" onclick="openViewer('img32.jpeg')">
+<img src="img33.jpeg" onclick="openViewer('img33.jpeg')">
+<img src="img34.jpeg" onclick="openViewer('img34.jpeg')">
+<img src="img35.jpeg" onclick="openViewer('img35.jpeg')">
+<img src="img36.jpeg" onclick="openViewer('img36.jpeg')">
+<img src="img37.jpeg" onclick="openViewer('img37.jpeg')">
+<img src="img38.jpeg" onclick="openViewer('img38.jpeg')">
+<img src="img39.jpeg" onclick="openViewer('img39.jpeg')">
+<img src="img40.jpeg" onclick="openViewer('img40.jpeg')">
+<img src="img41.jpeg" onclick="openViewer('img41.jpeg')">
+<img src="img42.jpeg" onclick="openViewer('img42.jpeg')">
+
+
+       
+</div>
+
+
+<footer>
+    <p>© 2025 Taita Taveta National Polytechnic</p>
+
+    <div class="social-links">
+        <a href="https://facebook.com/yourcollege" target="_blank">Facebook</a>
+        <a href="https://twitter.com/yourcollege" target="_blank">Twitter</a>
+        <a href="https://instagram.com/yourcollege" target="_blank">Instagram</a>
+        <a href="https://youtube.com/yourcollege" target="_blank">YouTube</a>
+    </div>
+</footer>
+<!-- Image Viewer Modal -->
+<div id="viewer" class="viewer" onclick="closeViewer()">
+    <span class="prev" onclick="prevImage(event)">&#10094;</span>
+    <img id="viewer-img" src="">
+    <span class="next" onclick="nextImage(event)">&#10095;</span>
+</div>
+
+<script>
+let currentIndex = 0;
+const totalImages = 42;  // you have img1.jpeg → img42.jpeg
+
+function openViewer(src) {
+    document.getElementById("viewer").style.display = "flex";
+    document.getElementById("viewer-img").src = src;
+    currentIndex = parseInt(src.match(/\d+/)[0]);
+}
+
+function closeViewer() {
+    document.getElementById("viewer").style.display = "none";
+}
+
+function nextImage(event) {
+    event.stopPropagation(); // prevent closing modal
+    currentIndex = (currentIndex % totalImages) + 1;
+    document.getElementById("viewer-img").src = `img${currentIndex}.jpeg`;
+}
+
+function prevImage(event) {
+    event.stopPropagation();
+    currentIndex = (currentIndex - 2 + totalImages) % totalImages + 1;
+    document.getElementById("viewer-img").src = `img${currentIndex}.jpeg`;
+}
+</script>
+
+</body>
+</html>
